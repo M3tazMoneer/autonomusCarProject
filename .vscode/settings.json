@@ -1,0 +1,25 @@
+{
+    "ROS2.distro": "humble",
+    "python.autoComplete.extraPaths": [
+        "/home/motaz/ROS2/install/turtle_chase_system/lib/python3.10/site-packages",
+        "/home/motaz/ROS2/install/temperature_interface/local/lib/python3.10/dist-packages",
+        "/home/motaz/ROS2/install/robot_info/local/lib/python3.10/dist-packages",
+        "/home/motaz/ROS2/install/my_robot_interfaces/local/lib/python3.10/dist-packages",
+        "/home/motaz/ROS2/install/my_py_pkg/lib/python3.10/site-packages",
+        "/home/motaz/ROS2/install/move_to_point_interfaces/local/lib/python3.10/dist-packages",
+        "/home/motaz/ROS2/install/interfaces/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/motaz/ROS2/install/turtle_chase_system/lib/python3.10/site-packages",
+        "/home/motaz/ROS2/install/temperature_interface/local/lib/python3.10/dist-packages",
+        "/home/motaz/ROS2/install/robot_info/local/lib/python3.10/dist-packages",
+        "/home/motaz/ROS2/install/my_robot_interfaces/local/lib/python3.10/dist-packages",
+        "/home/motaz/ROS2/install/my_py_pkg/lib/python3.10/site-packages",
+        "/home/motaz/ROS2/install/move_to_point_interfaces/local/lib/python3.10/dist-packages",
+        "/home/motaz/ROS2/install/interfaces/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
+}
